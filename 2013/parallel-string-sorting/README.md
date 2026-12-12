@@ -69,7 +69,7 @@ program. However, the *decompressed file size* must be added to the file name
 for this to be efficient: you must rename a compressed input file like
 `test.gz` to `test.12345.gz`, where 12345 is the decompressed file size!
 
-One can *limit* the input size (number of bytes) using `-s \<size>`, where size
+One can *limit* the input size (number of bytes) using `-s <size>`, where size
 can be expressed with suffixes like "512mb".
 
 The input strings can be saved using `--input` and the sorted output is saved
@@ -77,7 +77,7 @@ with `--output` (otherwise it is discarded).
 
 For parallel string sorters, the number of threads is specified by one of the
 arguments: `--threads`, `--some-threads`, `--all-threads` or `--thread-list
-\<#>`. Check the command line help for details.
+<#>`. Check the command line help for details.
 
 To isolate multiple algorithms runs, use the `--fork` argument, which will load
 data only once, or the `--datafork` parameter to reload the input in each
