@@ -1,1 +1,1 @@
-var searchData=[["degreeinterpolationgenerator",["DegreeInterpolationGenerator",["../classDegreeInterpolationGenerator.html",1,""]]],["double",["Double",["../classDouble.html",1,""]]]];
+var searchData=[["degreeinterpolationgenerator",["DegreeInterpolationGenerator",["../classDegreeInterpolationGenerator.html",1,""]]],["double",["Double",["../classDouble.html",1,""]]]]

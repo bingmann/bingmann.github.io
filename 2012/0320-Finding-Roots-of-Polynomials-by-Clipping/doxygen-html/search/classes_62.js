@@ -1,1 +1,1 @@
-var searchData=[["bezierclip",["BezierClip",["../classBezierClip.html",1,""]]]];
+var searchData=[["bezierclip",["BezierClip",["../classBezierClip.html",1,""]]]]
